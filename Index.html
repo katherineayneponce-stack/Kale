@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -11,78 +12,108 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <link rel="stylesheet" href="css/Main.css">
+    <link rel="stylesheet" href="css/Orquestador.css">
 </head>
 
 <body>
 
     <header class="header">
-        <section class="header__anuncio" role="region" aria-label="Promociones y envío">
+
+        <section class="header__anuncio" aria-label="Promociones y envío">
             <p class="header__texto">
                 ENVÍO GRATIS DESDE BS.300 · PLATA 925 CERTIFICADA · EMPAQUE DE REGALO INCLUIDO
             </p>
         </section>
 
         <section class="header__contenedor">
-            <h1 class="header__logo">KALE</h1>
+
+            <button
+                class="header__hamburguesa"
+                type="button"
+                aria-label="Abrir menú"
+                aria-controls="menu-categorias"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="header__logo" href="Index.html" aria-label="KALE, página de inicio">
+                KALE
+            </a>
 
             <search class="header__buscador">
                 <i class="header__buscador-icono fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-                <input class="header__campo" type="search"  placeholder="Buscar joyas" aria-label="Buscar joyas">
+
+                <input
+                    class="header__campo"
+                    type="search"
+                    placeholder="Buscar joyas"
+                    aria-label="Buscar productos"
+                    data-buscador >
             </search>
 
             <nav class="header__iconos" aria-label="Accesos de usuario">
 
-                <a class="header__enlace" href="#" aria-label="Ubicación">
+                <a class="header__enlace" href="Index.html#visitanos" aria-label="Ubicación">
                     <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
                 </a>
 
-                <a class="header__enlace" href="#" aria-label="Mi cuenta">
+                <a class="header__enlace" href="perfil.html" aria-label="Mi cuenta">
                     <i class="fa-regular fa-user" aria-hidden="true"></i>
                 </a>
 
-                <a class="header__enlace" href="#" aria-label="Favoritos">
+                <a class="header__enlace" href="favoritos.html" aria-label="Favoritos">
                     <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <span class="header__contador" data-contador-favoritos aria-live="polite"></span>
                 </a>
 
-                <a class="header__enlace" href="#" aria-label="Carrito de compras">
+                <a class="header__enlace" href="carrito.html" aria-label="Carrito de compras">
                     <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    <span class="header__contador" data-contador-carrito aria-live="polite"></span>
                 </a>
+
             </nav>
+
         </section>
 
-        <nav class="header__menu" aria-label="Categorías de productos">
+        <nav class="header__menu" id="menu-categorias" aria-label="Categorías de productos">
 
-            <a class="header__menu-enlace" href="#productos">NOVEDADES & DESTACADOS</a>
-            <a class="header__menu-enlace" href="#categorias">PULSERAS</a>
-            <a class="header__menu-enlace" href="#categorias">ANILLOS</a>
-            <a class="header__menu-enlace" href="#categorias">PENDIENTES</a>
-            <a class="header__menu-enlace" href="#categorias">COLLARES</a>
-            <a class="header__menu-enlace" href="#colecciones">COLECCIONES</a>
+            <a class="header__menu-enlace" href="Index.html#productos">NOVEDADES & DESTACADOS</a>
+            <a class="header__menu-enlace" href="pulseras.html">PULSERAS</a>
+            <a class="header__menu-enlace" href="anillos.html">ANILLOS</a>
+            <a class="header__menu-enlace" href="pendientes.html">PENDIENTES</a>
+            <a class="header__menu-enlace" href="collares.html">COLLARES</a>
+            <a class="header__menu-enlace" href="colecciones.html">COLECCIONES</a>
+
         </nav>
+
     </header>
 
-
-   
     <main class="main">
 
-        <!-- banner principal -->
         <section class="hero" aria-labelledby="hero-titulo">
+
+            <div class="hero__fondo" aria-hidden="true"></div>
 
             <div class="hero__contenido">
                 <p class="hero__etiqueta">COLECCIÓN OTOÑO 2026</p>
+
                 <h2 class="hero__titulo" id="hero-titulo">
                     Brillo sutil para momentos inolvidables
                 </h2>
+
                 <p class="hero__descripcion">
                     Joyas de plata 925 y baño de oro diseñadas para acompañarte
                     en cada momento especial.
                 </p>
+
                 <div class="hero__botones">
-                    <a class="hero__boton" href="#productos">
+                    <a class="hero__boton" href="colecciones.html">
                         EXPLORAR COLECCIÓN
                     </a>
+
                     <a class="hero__boton hero__boton--secundario" href="#productos">
                         VER NOVEDADES
                     </a>
@@ -98,11 +129,8 @@
 
         </section>
 
-        <div class="hero__fondo" aria-hidden="true"></div>
-
-
-        <!-- categorías -->
         <section class="categorias" id="categorias" aria-labelledby="categorias-titulo">
+
             <header class="categorias__encabezado">
                 <h2 class="categorias__titulo" id="categorias-titulo">Compra por categoría</h2>
             </header>
@@ -114,7 +142,7 @@
                         <img src="img/categoria-manilla.jpg" alt="Colección de pulseras">
                     </figure>
                     <h3 class="categorias__nombre">Pulseras</h3>
-                    <a class="categorias__enlace" href="#productos">VER TODO →</a>
+                    <a class="categorias__enlace" href="pulseras.html">VER TODO →</a>
                 </article>
 
                 <article class="categorias__tarjeta">
@@ -122,7 +150,7 @@
                         <img src="img/categoria-anillo.jpg" alt="Colección de anillos">
                     </figure>
                     <h3 class="categorias__nombre">Anillos</h3>
-                    <a class="categorias__enlace" href="#productos">VER TODO →</a>
+                    <a class="categorias__enlace" href="anillos.html">VER TODO →</a>
                 </article>
 
                 <article class="categorias__tarjeta">
@@ -130,7 +158,7 @@
                         <img src="img/categoria-pendiente.jpg" alt="Colección de pendientes">
                     </figure>
                     <h3 class="categorias__nombre">Pendientes</h3>
-                    <a class="categorias__enlace" href="#productos">VER TODO →</a>
+                    <a class="categorias__enlace" href="pendientes.html">VER TODO →</a>
                 </article>
 
                 <article class="categorias__tarjeta">
@@ -138,7 +166,7 @@
                         <img src="img/categoria-collares.jpg" alt="Colección de collares">
                     </figure>
                     <h3 class="categorias__nombre">Collares</h3>
-                    <a class="categorias__enlace" href="#productos">VER TODO →</a>
+                    <a class="categorias__enlace" href="collares.html">VER TODO →</a>
                 </article>
 
                 <article class="categorias__tarjeta">
@@ -146,30 +174,44 @@
                         <img src="img/categoria-coleccion.jpg" alt="Colecciones de joyería">
                     </figure>
                     <h3 class="categorias__nombre">Colecciones</h3>
-                    <a class="categorias__enlace" href="#colecciones">VER TODO →</a>
+                    <a class="categorias__enlace" href="colecciones.html">VER TODO →</a>
                 </article>
 
             </div>
         </section>
 
-
-        <!-- productos más vendidos -->
         <section class="productos" id="productos" aria-labelledby="productos-titulo">
 
             <header class="productos__encabezado">
                 <h2 class="productos__titulo" id="productos-titulo">Más vendidos</h2>
-                <a class="productos__enlace" href="#productos">VER TODO →</a>
+                <a class="productos__enlace" href="colecciones.html">VER TODO →</a>
             </header>
 
-            <div class="productos__lista">
+            <div class="productos__lista" data-lista-productos>
 
-                <article class="productos__tarjeta">
+                <article
+                    class="productos__tarjeta"
+                    data-producto
+                    data-id="anillo-noche-estrellada"
+                    data-nombre="Anillo Noche Estrellada"
+                    data-precio="336"
+                    data-material="Plata 925"
+                    data-imagen="img/anillo-noche-estrellada.jpg"
+                >
 
                     <figure class="productos__imagen">
                         <span class="productos__etiqueta">NUEVO</span>
-                        <button class="productos__favorito" type="button" aria-label="Agregar Anillo Noche Estrellada a favoritos">
+
+                        <button
+                            class="productos__favorito"
+                            type="button"
+                            aria-label="Agregar Anillo Noche Estrellada a favoritos"
+                            aria-pressed="false"
+                            data-favorito
+                        >
                             <i class="fa-regular fa-heart" aria-hidden="true"></i>
                         </button>
+
                         <img src="img/anillo-noche-estrellada.jpg" alt="Anillo Noche Estrellada de plata 925">
                     </figure>
 
@@ -177,14 +219,34 @@
                     <p class="productos__detalle">Plata 925</p>
                     <data class="productos__precio" value="336">Bs. 336</data>
 
+                    <button class="productos__agregar" type="button" data-agregar-carrito>
+                        AGREGAR AL CARRITO
+                    </button>
+
                 </article>
 
-                <article class="productos__tarjeta">
+                <article
+                    class="productos__tarjeta"
+                    data-producto
+                    data-id="collar-cisne"
+                    data-nombre="Collar Cisne"
+                    data-precio="430"
+                    data-material="Baño de oro 18k"
+                    data-imagen="img/collar-cisne.jpg"
+                >
 
                     <figure class="productos__imagen">
-                        <button class="productos__favorito" type="button" aria-label="Agregar Collar Cisne a favoritos">
+
+                        <button
+                            class="productos__favorito"
+                            type="button"
+                            aria-label="Agregar Collar Cisne a favoritos"
+                            aria-pressed="false"
+                            data-favorito
+                        >
                             <i class="fa-regular fa-heart" aria-hidden="true"></i>
                         </button>
+
                         <img src="img/collar-cisne.jpg" alt="Collar Cisne con baño de oro 18k">
                     </figure>
 
@@ -192,15 +254,35 @@
                     <p class="productos__detalle">Baño de oro 18k</p>
                     <data class="productos__precio" value="430">Bs. 430</data>
 
+                    <button class="productos__agregar" type="button" data-agregar-carrito>
+                        AGREGAR AL CARRITO
+                    </button>
+
                 </article>
 
-                <article class="productos__tarjeta">
+                <article
+                    class="productos__tarjeta"
+                    data-producto
+                    data-id="pendientes-gota"
+                    data-nombre="Pendientes Gota"
+                    data-precio="280"
+                    data-material="Plata 925"
+                    data-imagen="img/pendiente-gota.jpg"
+                >
 
                     <figure class="productos__imagen">
                         <span class="productos__etiqueta">NUEVO</span>
-                        <button class="productos__favorito" type="button" aria-label="Agregar Pendientes Gota a favoritos">
+
+                        <button
+                            class="productos__favorito"
+                            type="button"
+                            aria-label="Agregar Pendientes Gota a favoritos"
+                            aria-pressed="false"
+                            data-favorito
+                        >
                             <i class="fa-regular fa-heart" aria-hidden="true"></i>
                         </button>
+
                         <img src="img/pendiente-gota.jpg" alt="Pendientes Gota de plata 925">
                     </figure>
 
@@ -208,14 +290,34 @@
                     <p class="productos__detalle">Plata 925</p>
                     <data class="productos__precio" value="280">Bs. 280</data>
 
+                    <button class="productos__agregar" type="button" data-agregar-carrito>
+                        AGREGAR AL CARRITO
+                    </button>
+
                 </article>
 
-                <article class="productos__tarjeta">
+                <article
+                    class="productos__tarjeta"
+                    data-producto
+                    data-id="pulsera-eterna"
+                    data-nombre="Pulsera Eterna"
+                    data-precio="360"
+                    data-material="Baño de oro 18k"
+                    data-imagen="img/manilla-eterna.jpg"
+                >
 
                     <figure class="productos__imagen">
-                        <button class="productos__favorito" type="button" aria-label="Agregar Pulsera Eterna a favoritos">
+
+                        <button
+                            class="productos__favorito"
+                            type="button"
+                            aria-label="Agregar Pulsera Eterna a favoritos"
+                            aria-pressed="false"
+                            data-favorito
+                        >
                             <i class="fa-regular fa-heart" aria-hidden="true"></i>
                         </button>
+
                         <img src="img/manilla-eterna.jpg" alt="Pulsera Eterna con baño de oro 18k">
                     </figure>
 
@@ -223,14 +325,18 @@
                     <p class="productos__detalle">Baño de oro 18k</p>
                     <data class="productos__precio" value="360">Bs. 360</data>
 
+                    <button class="productos__agregar" type="button" data-agregar-carrito>
+                        AGREGAR AL CARRITO
+                    </button>
+
                 </article>
 
             </div>
 
+            <p class="productos__mensaje" data-mensaje-productos aria-live="polite"></p>
+
         </section>
 
-
-        <!-- colecciones -->
         <section class="colecciones" id="colecciones" aria-label="Colecciones destacadas">
 
             <article class="colecciones__tarjeta colecciones__tarjeta--plata">
@@ -245,7 +351,7 @@
                     <p class="colecciones__descripcion">
                         Brillo frío y atemporal, para uso diario.
                     </p>
-                    <a href="#productos" class="colecciones__enlace">DESCUBRIR →</a>
+                    <a href="colecciones.html#plata-925" class="colecciones__enlace">DESCUBRIR →</a>
                 </div>
 
             </article>
@@ -262,15 +368,13 @@
                     <p class="colecciones__descripcion">
                         Calidez luminosa para tus momentos especiales.
                     </p>
-                    <a href="#productos" class="colecciones__enlace">DESCUBRIR →</a>
+                    <a href="colecciones.html#bano-oro" class="colecciones__enlace">DESCUBRIR →</a>
                 </div>
 
             </article>
 
         </section>
 
-
-        <!-- historia de la marca -->
         <section class="historia" aria-labelledby="historia-titulo">
 
             <p class="historia__etiqueta">NUESTRA ESENCIA</p>
@@ -290,8 +394,6 @@
 
         </section>
 
-
-        <!-- beneficios de compra -->
         <section class="beneficios" aria-label="Beneficios de compra">
 
             <article class="beneficios__tarjeta">
@@ -328,26 +430,33 @@
 
         </section>
 
-
-        <!-- suscripción -->
+        
         <section class="suscripcion" aria-labelledby="suscripcion-titulo">
 
             <div class="suscripcion__contenido">
-                <h2 class="suscripcion__titulo" id="suscripcion-titulo">Únete al círculo KALE</h2>
+                <h2 class="suscripcion__titulo" id="suscripcion-titulo">
+                    Únete al círculo KALE
+                </h2>
+
                 <p class="suscripcion__descripcion">
                     Novedades, lanzamientos y 10% en tu primera compra.
                 </p>
             </div>
 
-            <form class="suscripcion__formulario">
+            <form
+                class="suscripcion__formulario"
+                id="suscripcion-formulario"
+                data-suscripcion>
 
                 <label class="suscripcion__campo">
                     <span class="suscripcion__campo-texto">Correo electrónico</span>
+
                     <input
                         class="suscripcion__input"
                         type="email"
                         name="correo"
                         placeholder="Tu correo electrónico"
+                        autocomplete="email"
                         required>
                 </label>
 
@@ -357,11 +466,129 @@
 
             </form>
 
+            <p
+                class="suscripcion__mensaje"
+                data-mensaje-suscripcion
+                aria-live="polite"
+                role="status">
+            </p>
+
         </section>
+
+       
 
     </main>
 
-    <script src="js/main.js"></script>
+    <footer class="footer">
 
-    </body>
-    </html>
+        <div class="footer__contenedor">
+
+            <section class="footer__marca">
+                <a class="footer__logo" href="Index.html">KALE</a>
+
+                <p class="footer__descripcion">
+                    Joyas de plata y oro para los momentos que brillan.
+                </p>
+            </section>
+
+            <nav class="footer__columna" aria-label="Comprar">
+
+                <button
+                    class="footer__titulo"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    COMPRAR
+                </button>
+
+                <ul class="footer__lista">
+                    <li>
+                        <a href="Index.html#productos" class="footer__enlace">Novedades</a>
+                    </li>
+                    <li>
+                        <a href="pulseras.html" class="footer__enlace">Pulseras</a>
+                    </li>
+                    <li>
+                        <a href="anillos.html" class="footer__enlace">Anillos</a>
+                    </li>
+                    <li>
+                        <a href="pendientes.html" class="footer__enlace">Pendientes</a>
+                    </li>
+                    <li>
+                        <a href="collares.html" class="footer__enlace">Collares</a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <section class="footer__columna">
+
+                <button
+                    class="footer__titulo"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    AYUDA
+                </button>
+
+                <ul class="footer__lista">
+                    <li><span class="footer__texto">Envíos</span></li>
+                    <li><span class="footer__texto">Cambios y devoluciones</span></li>
+                    <li><span class="footer__texto">Guía de tallas</span></li>
+                    <li><span class="footer__texto">Cuidado de joyas</span></li>
+                </ul>
+
+            </section>
+
+            <section class="footer__columna" id="visitanos">
+
+                <button
+                    class="footer__titulo"
+                    type="button"
+                    aria-expanded="false"
+                >
+                    VISÍTANOS
+                </button>
+
+                <ul class="footer__lista">
+                    <li>
+                        <span class="footer__texto">Calle X 123</span>
+                    </li>
+                    <li>
+                        <span class="footer__texto">Lun-Sáb · 10:00-20:00</span>
+                    </li>
+                    <li>
+                        <a href="mailto:hola@kale.com" class="footer__enlace">
+                            hola@kale.com
+                        </a>
+                    </li>
+                </ul>
+
+            </section>
+
+        </div>
+
+        <div class="footer__inferior">
+
+            <p class="footer__derechos">
+                © 2026 Kale Joyería. Todos los derechos reservados.
+            </p>
+
+            <div class="footer__legal">
+                <span class="footer__texto">Privacidad</span>
+                <span>·</span>
+                <span class="footer__texto">Términos</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/footer.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/favoritos.js" defer></script>
+    <script src="js/carrito.js" defer></script>
+
+</body>
+</html>

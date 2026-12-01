@@ -1,0 +1,263 @@
+.usuario {
+    width: 100%;
+    min-height: 70vh;
+    padding: 65px 7%;
+    background-color: var(--color-marfil);
+}
+
+.usuario__encabezado {
+    max-width: 1200px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.usuario__etiqueta {
+    margin-bottom: 12px;
+    color: var(--color-dorado);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.usuario__titulo {
+    margin: 0;
+    color: var(--color-burdeos);
+    font-family: var(--font-logo);
+    font-size: 48px;
+    font-weight: 400;
+}
+
+.usuario__descripcion {
+    margin-top: 12px;
+    color: var(--color-texto);
+    font-size: 14px;
+}
+
+/* distribucion del perfil */
+
+.perfil {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+/* menu lateral */
+
+.perfil__menu {
+    display: flex;
+    flex-direction: column;
+    padding: 28px 22px;
+    background-color: #ffffff;
+    border: 1px solid var(--color-borde);
+}
+
+.perfil__menu-titulo {
+    margin: 0 0 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--color-borde);
+    color: var(--color-burdeos);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.perfil__menu-enlace {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 10px;
+    color: var(--color-texto);
+    font-size: 13px;
+    text-decoration: none;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.perfil__menu-enlace i {
+    width: 18px;
+    text-align: center;
+}
+
+.perfil__menu-enlace:hover,
+.perfil__menu-enlace--activo {
+    background-color: var(--color-marfil);
+    color: var(--color-vino);
+}
+
+/* contenido del perfil */
+
+.perfil__contenido {
+    padding: 38px;
+    background-color: #ffffff;
+    border: 1px solid var(--color-borde);
+}
+
+.perfil__subtitulo {
+    margin: 0 0 10px;
+    color: var(--color-burdeos);
+    font-family: var(--font-logo);
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.perfil__texto {
+    margin: 0 0 30px;
+    color: var(--color-texto);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* formulario */
+
+.perfil__formulario {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.perfil__campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.perfil__campo span {
+    color: var(--color-burdeos);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.perfil__campo input {
+    width: 100%;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid var(--color-borde);
+    outline: none;
+    background-color: #ffffff;
+    color: var(--color-texto);
+    font-family: var(--font-principal);
+    font-size: 13px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.perfil__campo input::placeholder {
+    color: #aaa0a0;
+}
+
+.perfil__campo input:focus {
+    border-color: var(--color-dorado);
+    box-shadow: 0 0 0 2px rgba(204, 158, 77, 0.12);
+}
+
+.perfil__campo--completo {
+    grid-column: 1 / -1;
+}
+
+/* boton */
+
+.perfil__boton {
+    grid-column: 1 / -1;
+    width: 220px;
+    min-height: 48px;
+    margin-top: 8px;
+    border: 1px solid var(--color-vino);
+    background-color: var(--color-vino);
+    color: var(--color-marfil);
+    font-family: var(--font-principal);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.perfil__boton:hover {
+    background-color: transparent;
+    color: var(--color-vino);
+}
+
+/* mensajes */
+
+.perfil__mensaje {
+    grid-column: 1 / -1;
+    min-height: 18px;
+    margin: 0;
+    font-size: 12px;
+}
+
+.perfil__mensaje--exito {
+    color: #39734b;
+}
+
+.perfil__mensaje--error {
+    color: #a83232;
+}
+
+/* adaptacion a tablets */
+
+@media (max-width: 800px) {
+
+    .usuario {
+        padding: 50px 5%;
+    }
+
+    .perfil {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .perfil__menu {
+        padding: 20px;
+    }
+
+    .perfil__menu-titulo {
+        margin-bottom: 10px;
+    }
+
+    .perfil__menu-enlace {
+        padding: 12px 10px;
+    }
+
+}
+
+/* adaptacion a celulares */
+
+@media (max-width: 500px) {
+
+    .usuario {
+        padding: 40px 5%;
+    }
+
+    .usuario__titulo {
+        font-size: 39px;
+    }
+
+    .usuario__descripcion {
+        font-size: 12px;
+    }
+
+    .perfil__contenido {
+        padding: 23px 18px;
+    }
+
+    .perfil__subtitulo {
+        font-size: 26px;
+    }
+
+    .perfil__formulario {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .perfil__campo--completo,
+    .perfil__boton,
+    .perfil__mensaje {
+        grid-column: 1;
+    }
+
+    .perfil__boton {
+        width: 100%;
+    }
+
+}

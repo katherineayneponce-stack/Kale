@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Administra tus datos personales y preferencias en KALE.">
+    <title>Mi perfil | KALE</title>
+
+    <link rel="stylesheet" href="css/Orquestador.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <section class="header__anuncio" aria-label="Promociones y envío">
+            <p class="header__texto">
+                ENVÍO GRATIS DESDE BS.300 · PLATA 925 CERTIFICADA · EMPAQUE DE REGALO INCLUIDO
+            </p>
+        </section>
+
+        <section class="header__contenedor">
+
+            <button
+                class="header__hamburguesa"
+                type="button"
+                aria-label="Abrir menú"
+                aria-controls="menu-categorias"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="header__logo" href="Index.html">KALE</a>
+
+            <search class="header__buscador">
+                <i class="header__buscador-icono fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+
+                <input
+                    class="header__campo"
+                    type="search"
+                    placeholder="Buscar joyas"
+                    aria-label="Buscar joyas"
+                    data-buscador
+                >
+            </search>
+
+            <nav class="header__iconos" aria-label="Accesos de usuario">
+
+                <a class="header__enlace" href="Index.html#visitanos" aria-label="Ubicación">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                </a>
+
+                <a class="header__enlace" href="perfil.html" aria-label="Mi cuenta">
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                </a>
+
+                <a class="header__enlace" href="favoritos.html" aria-label="Favoritos">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <span class="header__contador" data-contador-favoritos aria-live="polite"></span>
+                </a>
+
+                <a class="header__enlace" href="carrito.html" aria-label="Carrito de compras">
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    <span class="header__contador" data-contador-carrito aria-live="polite"></span>
+                </a>
+
+            </nav>
+
+        </section>
+
+        <nav class="header__menu" id="menu-categorias" aria-label="Categorías de productos">
+
+            <a class="header__menu-enlace" href="Index.html#productos">NOVEDADES & DESTACADOS</a>
+            <a class="header__menu-enlace" href="pulseras.html">PULSERAS</a>
+            <a class="header__menu-enlace" href="anillos.html">ANILLOS</a>
+            <a class="header__menu-enlace" href="pendientes.html">PENDIENTES</a>
+            <a class="header__menu-enlace" href="collares.html">COLLARES</a>
+            <a class="header__menu-enlace" href="colecciones.html">COLECCIONES</a>
+
+        </nav>
+
+    </header>
+
+    <main class="usuario">
+
+        <section class="usuario__encabezado">
+            <p class="usuario__etiqueta">BIENVENIDA A KALE</p>
+            <h1 class="usuario__titulo">Mi perfil</h1>
+            <p class="usuario__descripcion">
+                Administra tus datos y preferencias personales.
+            </p>
+        </section>
+
+        <section class="perfil">
+
+            <nav class="perfil__menu" aria-label="Menú de mi cuenta">
+
+                <h2 class="perfil__menu-titulo">MI CUENTA</h2>
+
+                <a href="#datos" class="perfil__menu-enlace perfil__menu-enlace--activo">
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                    Datos personales
+                </a>
+
+                <a href="favoritos.html" class="perfil__menu-enlace">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    Mis favoritos
+                </a>
+
+                <a href="carrito.html" class="perfil__menu-enlace">
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    Mi carrito
+                </a>
+
+            </nav>
+
+            <section class="perfil__contenido" id="datos">
+
+                <h2 class="perfil__subtitulo">Información personal</h2>
+
+                <p class="perfil__texto">
+                    Completa tus datos para facilitar tus próximas compras.
+                </p>
+
+                <form class="perfil__formulario" data-perfil-formulario>
+
+                    <label class="perfil__campo">
+                        <span>Nombre</span>
+                        <input
+                            type="text"
+                            name="nombre"
+                            placeholder="Tu nombre"
+                            autocomplete="given-name"
+                            data-perfil-campo
+                        >
+                    </label>
+
+                    <label class="perfil__campo">
+                        <span>Apellido</span>
+                        <input
+                            type="text"
+                            name="apellido"
+                            placeholder="Tu apellido"
+                            autocomplete="family-name"
+                            data-perfil-campo
+                        >
+                    </label>
+
+                    <label class="perfil__campo">
+                        <span>Correo electrónico</span>
+                        <input
+                            type="email"
+                            name="correo"
+                            placeholder="tu@correo.com"
+                            autocomplete="email"
+                            data-perfil-campo
+                        >
+                    </label>
+
+                    <label class="perfil__campo">
+                        <span>Teléfono</span>
+                        <input
+                            type="tel"
+                            name="telefono"
+                            placeholder="Tu número de teléfono"
+                            autocomplete="tel"
+                            data-perfil-campo
+                        >
+                    </label>
+
+                    <label class="perfil__campo perfil__campo--completo">
+                        <span>Dirección</span>
+                        <input
+                            type="text"
+                            name="direccion"
+                            placeholder="Tu dirección de entrega"
+                            autocomplete="street-address"
+                            data-perfil-campo
+                        >
+                    </label>
+
+                    <button class="perfil__boton" type="submit">
+                        GUARDAR CAMBIOS
+                    </button>
+
+                    <p class="perfil__mensaje" data-mensaje-perfil aria-live="polite"></p>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer__contenedor">
+
+            <section class="footer__marca">
+                <a href="Index.html" class="footer__logo">KALE</a>
+
+                <p class="footer__descripcion">
+                    Joyas de plata y oro para los momentos que brillan.
+                </p>
+            </section>
+
+            <nav class="footer__columna" aria-label="Comprar">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    COMPRAR
+                </button>
+
+                <ul class="footer__lista">
+                    <li><a class="footer__enlace" href="Index.html#productos">Novedades</a></li>
+                    <li><a class="footer__enlace" href="pulseras.html">Pulseras</a></li>
+                    <li><a class="footer__enlace" href="anillos.html">Anillos</a></li>
+                    <li><a class="footer__enlace" href="pendientes.html">Pendientes</a></li>
+                    <li><a class="footer__enlace" href="collares.html">Collares</a></li>
+                    <li><a class="footer__enlace" href="colecciones.html">Colecciones</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer__columna" aria-label="Ayuda">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    AYUDA
+                </button>
+
+                <ul class="footer__lista">
+                    <li><span class="footer__texto">Envíos</span></li>
+                    <li><span class="footer__texto">Cambios y devoluciones</span></li>
+                    <li><span class="footer__texto">Guía de tallas</span></li>
+                    <li><span class="footer__texto">Cuidado de joyas</span></li>
+                </ul>
+            </nav>
+
+            <section class="footer__columna" id="visitanos">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    VISÍTANOS
+                </button>
+
+                <ul class="footer__lista">
+                    <li><span class="footer__texto">Calle X 123</span></li>
+                    <li><span class="footer__texto">Lun-Sáb · 10:00-20:00</span></li>
+                    <li><a class="footer__enlace" href="mailto:hola@kale.com">hola@kale.com</a></li>
+                </ul>
+            </section>
+
+        </div>
+
+        <div class="footer__inferior">
+
+            <p class="footer__derechos">
+                © 2026 Kale Joyería. Todos los derechos reservados.
+            </p>
+
+            <div class="footer__legal">
+                <span class="footer__texto">Privacidad</span>
+                <span>·</span>
+                <span class="footer__texto">Términos</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/footer.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/perfil.js" defer></script>
+
+</body>
+</html>

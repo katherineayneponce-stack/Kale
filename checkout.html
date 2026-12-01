@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Completa tus datos y prepara tu pedido en KALE.">
+    <title>Finalizar compra | KALE</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/Orquestador.css">
+   
+</head>
+
+<body>
+
+    <header class="header">
+
+        <section class="header__anuncio" role="region" aria-label="Promociones y envío">
+            <p class="header__texto">
+                ENVÍO GRATIS DESDE BS.300 · PLATA 925 CERTIFICADA · EMPAQUE DE REGALO INCLUIDO
+            </p>
+        </section>
+
+        <section class="header__contenedor">
+
+            <button
+                class="header__hamburguesa"
+                type="button"
+                aria-label="Abrir menú"
+                aria-controls="menu-categorias"
+                aria-expanded="false"
+                data-menu-toggle>
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="header__logo" href="Index.html">KALE</a>
+
+            <search class="header__buscador">
+                <i class="header__buscador-icono fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input
+                    class="header__campo"
+                    type="search"
+                    placeholder="Buscar joyas"
+                    aria-label="Buscar joyas"
+                    data-buscador>
+            </search>
+
+            <nav class="header__iconos" aria-label="Accesos de usuario">
+
+                <a class="header__enlace" href="Index.html#visitanos" aria-label="Ir a ubicación">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                </a>
+
+                <a class="header__enlace" href="perfil.html" aria-label="Mi cuenta">
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                </a>
+
+                <a class="header__enlace" href="favoritos.html" aria-label="Favoritos">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <span data-contador-favoritos>0</span>
+                </a>
+
+                <a class="header__enlace" href="carrito.html" aria-label="Carrito de compras">
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    <span data-contador-carrito>0</span>
+                </a>
+
+            </nav>
+        </section>
+
+        <nav class="header__menu" id="menu-categorias" aria-label="Categorías de productos">
+
+            <a class="header__menu-enlace" href="colecciones.html">NOVEDADES & DESTACADOS</a>
+            <a class="header__menu-enlace" href="pulseras.html">PULSERAS</a>
+            <a class="header__menu-enlace" href="anillos.html">ANILLOS</a>
+            <a class="header__menu-enlace" href="pendientes.html">PENDIENTES</a>
+            <a class="header__menu-enlace" href="collares.html">COLLARES</a>
+            <a class="header__menu-enlace" href="colecciones.html">COLECCIONES</a>
+
+        </nav>
+
+    </header>
+
+    <main class="checkout">
+
+        <section class="checkout__encabezado">
+            <p class="usuario__etiqueta">CASI ES TUYO</p>
+            <h2 class="usuario__titulo">Finalizar compra</h2>
+            <p class="usuario__descripcion">
+                Completa tus datos para preparar tu pedido.
+            </p>
+        </section>
+
+        <div class="checkout__contenedor">
+
+            <form class="checkout__formulario" id="checkout-form" data-checkout-form>
+
+                <section class="checkout__seccion">
+                    <h3 class="checkout__subtitulo">Información de contacto</h3>
+
+                    <label class="checkout__campo">
+                        <span>Nombre completo</span>
+                        <input
+                            type="text"
+                            name="nombre"
+                            placeholder="Nombre y apellido"
+                            autocomplete="name"
+                            required>
+                    </label>
+
+                    <label class="checkout__campo">
+                        <span>Correo electrónico</span>
+                        <input
+                            type="email"
+                            name="correo"
+                            placeholder="tu@correo.com"
+                            autocomplete="email"
+                            required>
+                    </label>
+
+                    <label class="checkout__campo">
+                        <span>Teléfono</span>
+                        <input
+                            type="tel"
+                            name="telefono"
+                            placeholder="Número de teléfono"
+                            autocomplete="tel"
+                            required>
+                    </label>
+                </section>
+
+                <section class="checkout__seccion">
+                    <h3 class="checkout__subtitulo">Dirección de entrega</h3>
+
+                    <label class="checkout__campo">
+                        <span>Departamento</span>
+                        <select name="departamento" required>
+                            <option value="">Seleccionar departamento</option>
+                            <option value="La Paz">La Paz</option>
+                            <option value="Tarija">Tarija</option>
+                            <option value="Santa Cruz">Santa Cruz</option>
+                            <option value="Cochabamba">Cochabamba</option>
+                            <option value="Oruro">Oruro</option>
+                            <option value="Potosí">Potosí</option>
+                            <option value="Chuquisaca">Chuquisaca</option>
+                            <option value="Beni">Beni</option>
+                            <option value="Pando">Pando</option>
+                        </select>
+                    </label>
+
+                    <label class="checkout__campo">
+                        <span>Ciudad</span>
+                        <input
+                            type="text"
+                            name="ciudad"
+                            placeholder="Tu ciudad"
+                            autocomplete="address-level2"
+                            required>
+                    </label>
+
+                    <label class="checkout__campo">
+                        <span>Dirección completa</span>
+                        <input
+                            type="text"
+                            name="direccion"
+                            placeholder="Calle, número y zona"
+                            autocomplete="street-address"
+                            required>
+                    </label>
+
+                    <label class="checkout__campo">
+                        <span>Referencia (opcional)</span>
+                        <input
+                            type="text"
+                            name="referencia"
+                            placeholder="Referencia para encontrar tu domicilio">
+                    </label>
+                </section>
+
+                <section class="checkout__seccion">
+                    <h3 class="checkout__subtitulo">Método de pago</h3>
+
+                    <label class="checkout__opcion">
+                        <input type="radio" name="pago" value="transferencia" required>
+                        <span>Transferencia bancaria</span>
+                    </label>
+
+                    <label class="checkout__opcion">
+                        <input type="radio" name="pago" value="contraentrega">
+                        <span>Pago contra entrega</span>
+                    </label>
+                </section>
+
+                <p class="checkout__mensaje" data-mensaje-checkout aria-live="polite"></p>
+
+                <button class="checkout__boton" type="submit" data-confirmar-pedido>
+                    CONFIRMAR PEDIDO
+                </button>
+
+            </form>
+
+            <aside class="checkout__resumen" data-resumen-checkout>
+
+                <h3 class="checkout__resumen-titulo">Resumen de compra</h3>
+
+                <div class="checkout__productos" data-checkout-productos>
+
+                    <div class="checkout__producto">
+                        <img
+                            src="img/anillo-noche-estrellada.jpg"
+                            alt="Anillo Noche Estrellada">
+
+                        <div>
+                            <p class="checkout__producto-nombre">
+                                Anillo Noche Estrellada
+                            </p>
+
+                            <p class="checkout__producto-detalle">
+                                Plata 925 · Cantidad: 1
+                            </p>
+
+                            <p class="checkout__producto-precio">Bs. 336</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="checkout__fila">
+                    <span>Subtotal</span>
+                    <span data-checkout-subtotal>Bs. 336</span>
+                </div>
+
+                <div class="checkout__fila">
+                    <span>Envío</span>
+                    <span data-checkout-envio>Por calcular</span>
+                </div>
+
+                <div class="checkout__total">
+                    <span>Total</span>
+                    <span data-checkout-total>Bs. 336</span>
+                </div>
+
+                <p class="checkout__nota">
+                    El costo de envío se confirmará según la dirección de entrega.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer__contenedor">
+
+            <section class="footer__marca">
+                <a href="Index.html" class="footer__logo">KALE</a>
+                <p class="footer__descripcion">
+                    Joyas de plata y oro para los momentos que brillan.
+                </p>
+            </section>
+
+            <nav class="footer__columna" aria-label="Comprar">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    COMPRAR
+                </button>
+                <a class="footer__enlace" href="colecciones.html">Novedades</a>
+                <a class="footer__enlace" href="pulseras.html">Pulseras</a>
+                <a class="footer__enlace" href="anillos.html">Anillos</a>
+                <a class="footer__enlace" href="pendientes.html">Pendientes</a>
+                <a class="footer__enlace" href="collares.html">Collares</a>
+            </nav>
+
+            <section class="footer__columna" aria-label="Ayuda">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    AYUDA
+                </button>
+                <span class="footer__texto">Envíos</span>
+                <span class="footer__texto">Cambios y devoluciones</span>
+                <span class="footer__texto">Guía de tallas</span>
+                <span class="footer__texto">Cuidado de joyas</span>
+            </section>
+
+            <section class="footer__columna" id="visitanos">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    VISÍTANOS
+                </button>
+                <p class="footer__texto">Calle X 123</p>
+                <p class="footer__texto">Lun-Sáb · 10:00-20:00</p>
+                <a class="footer__enlace" href="mailto:hola@kale.com">hola@kale.com</a>
+            </section>
+
+        </div>
+
+        <div class="footer__inferior">
+            <p class="footer__derechos">
+                © 2026 Kale Joyería. Todos los derechos reservados.
+            </p>
+
+            <div class="footer__legal">
+                <span class="footer__texto">Privacidad</span>
+                <span>·</span>
+                <span class="footer__texto">Términos</span>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/footer.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/carrito.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+
+</body>
+</html>

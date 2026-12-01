@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Revisa los productos seleccionados en tu carrito KALE.">
+    <title>Mi carrito | KALE</title>
+
+    <link rel="stylesheet" href="css/Orquestador.css">
+    <link rel="stylesheet" href="css/catalogo.css">
+    <link rel="stylesheet" href="css/usuario.cSS">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+
+        <section class="header__anuncio" aria-label="Promociones y envío">
+            <p class="header__texto">
+                ENVÍO GRATIS DESDE BS.300 · PLATA 925 CERTIFICADA · EMPAQUE DE REGALO INCLUIDO
+            </p>
+        </section>
+
+        <section class="header__contenedor">
+
+            <button
+                class="header__hamburguesa"
+                type="button"
+                aria-label="Abrir menú"
+                aria-controls="menu-categorias"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a class="header__logo" href="Index.html">KALE</a>
+
+            <search class="header__buscador">
+                <i class="header__buscador-icono fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <input
+                    class="header__campo"
+                    type="search"
+                    placeholder="Buscar joyas"
+                    aria-label="Buscar joyas"
+                    data-buscador
+                >
+            </search>
+
+            <nav class="header__iconos" aria-label="Accesos de usuario">
+
+                <a class="header__enlace" href="Index.html#visitanos" aria-label="Ubicación">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                </a>
+
+                <a class="header__enlace" href="perfil.html" aria-label="Mi cuenta">
+                    <i class="fa-regular fa-user" aria-hidden="true"></i>
+                </a>
+
+                <a class="header__enlace" href="favoritos.html" aria-label="Favoritos">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <span class="header__contador" data-contador-favoritos aria-live="polite">0</span>
+                </a>
+
+                <a class="header__enlace" href="carrito.html" aria-label="Carrito de compras">
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    <span class="header__contador" data-contador-carrito aria-live="polite">0</span>
+                </a>
+
+            </nav>
+
+        </section>
+
+        <nav class="header__menu" id="menu-categorias" aria-label="Categorías de productos">
+            <a class="header__menu-enlace" href="Index.html#productos">NOVEDADES & DESTACADOS</a>
+            <a class="header__menu-enlace" href="pulseras.html">PULSERAS</a>
+            <a class="header__menu-enlace" href="anillos.html">ANILLOS</a>
+            <a class="header__menu-enlace" href="pendientes.html">PENDIENTES</a>
+            <a class="header__menu-enlace" href="collares.html">COLLARES</a>
+            <a class="header__menu-enlace" href="colecciones.html">COLECCIONES</a>
+        </nav>
+
+    </header>
+
+    <main class="pagina-usuario">
+
+        <section class="pagina-usuario__encabezado">
+            <p class="catalogo__etiqueta">TU COMPRA</p>
+            <h1 class="catalogo__titulo">Mi carrito</h1>
+            <p class="catalogo__descripcion">
+                Revisa tus piezas seleccionadas antes de continuar.
+            </p>
+        </section>
+
+        <section class="carrito">
+
+            <div class="carrito__productos">
+
+                <div class="carrito__vacio" data-carrito-vacio>
+
+                    <i class="fa-solid fa-bag-shopping carrito__icono" aria-hidden="true"></i>
+
+                    <h2 class="carrito__titulo">Tu carrito está vacío</h2>
+
+                    <p class="carrito__descripcion">
+                        Todavía no has agregado ninguna joya a tu bolsa.
+                    </p>
+
+                    <a class="favoritos__boton" href="colecciones.html">
+                        EXPLORAR JOYAS
+                    </a>
+
+                </div>
+
+                <div
+                    class="carrito__lista"
+                    data-lista-carrito
+                    aria-live="polite">
+                </div>
+
+            </div>
+
+            <aside class="carrito__resumen">
+
+                <h2 class="carrito__resumen-titulo">Resumen de compra</h2>
+
+                <div class="carrito__fila">
+                    <span>Subtotal</span>
+                    <span data-carrito-subtotal>Bs. 0.00</span>
+                </div>
+
+                <div class="carrito__fila">
+                    <span>Envío</span>
+                    <span data-carrito-envio>Por calcular</span>
+                </div>
+
+                <div class="carrito__total">
+                    <span>Total</span>
+                    <span data-carrito-total>Bs. 0.00</span>
+                </div>
+
+                <button
+                    class="carrito__boton"
+                    type="button"
+                    data-continuar-compra
+                    disabled
+                >
+                    CONTINUAR COMPRA
+                </button>
+
+                <a class="carrito__seguir" href="colecciones.html">
+                    Seguir comprando
+                </a>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer__contenedor">
+
+            <section class="footer__marca">
+                <a class="footer__logo" href="Index.html">KALE</a>
+
+                <p class="footer__descripcion">
+                    Joyas de plata y oro para los momentos que brillan.
+                </p>
+            </section>
+
+            <nav class="footer__columna" aria-label="Comprar">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    COMPRAR
+                </button>
+
+                <ul class="footer__lista">
+                    <li><a href="Index.html#productos" class="footer__enlace">Novedades</a></li>
+                    <li><a href="pulseras.html" class="footer__enlace">Pulseras</a></li>
+                    <li><a href="anillos.html" class="footer__enlace">Anillos</a></li>
+                    <li><a href="pendientes.html" class="footer__enlace">Pendientes</a></li>
+                    <li><a href="collares.html" class="footer__enlace">Collares</a></li>
+                    <li><a href="colecciones.html" class="footer__enlace">Colecciones</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer__columna" aria-label="Ayuda">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    AYUDA
+                </button>
+
+                <ul class="footer__lista">
+                    <li><span class="footer__texto">Envíos</span></li>
+                    <li><span class="footer__texto">Cambios y devoluciones</span></li>
+                    <li><span class="footer__texto">Guía de tallas</span></li>
+                    <li><span class="footer__texto">Cuidado de joyas</span></li>
+                </ul>
+            </nav>
+
+            <section class="footer__columna" id="visitanos">
+                <button class="footer__titulo" type="button" aria-expanded="false">
+                    VISÍTANOS
+                </button>
+
+                <ul class="footer__lista">
+                    <li><span class="footer__texto">Calle X 123</span></li>
+                    <li><span class="footer__texto">Lun-Sáb · 10:00-20:00</span></li>
+                    <li><a href="mailto:hola@kale.com" class="footer__enlace">hola@kale.com</a></li>
+                </ul>
+            </section>
+
+        </div>
+
+        <div class="footer__inferior">
+
+            <p class="footer__derechos">
+                © 2026 Kale Joyería. Todos los derechos reservados.
+            </p>
+
+            <div class="footer__legal">
+                <span class="footer__texto">Privacidad</span>
+                <span>·</span>
+                <span class="footer__texto">Términos</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/footer.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/carrito.js" defer></script>
+    <script src="js/checkout.js" defer></script>
+
+</body>
+</html>
