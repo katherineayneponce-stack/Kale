@@ -4,10 +4,12 @@
 @import url("Main.css");
 @import url("Footer.css");
 @import url("catalogo.css");
-@import url("usuario.css");
+@import url("vitrina.css");
 @import url("colecciones.css");
 @import url("perfil.css");
 @import url("checkout.css");
+@import url(carrito.css);
+@import url(favoritos.css);
 
 /* paleta de colores y variables */
 :root {

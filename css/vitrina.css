@@ -34,8 +34,6 @@
     line-height: 1.8;
 }
 
-/* organización de las colecciones */
-
 .coleccion-pagina__lista {
     display: flex;
     flex-direction: column;
@@ -48,8 +46,6 @@
     flex-direction: column;
     gap: 45px;
 }
-
-/* banner de cada colección */
 
 .coleccion-pagina__banner {
     position: relative;
@@ -69,8 +65,6 @@
     object-position: center;
 }
 
-/* capa oscura para mejorar la lectura */
-
 .coleccion-pagina__banner::after {
     position: absolute;
     inset: 0;
@@ -82,8 +76,6 @@
         rgba(51, 19, 31, 0.12) 100%
     );
 }
-
-/* texto del banner */
 
 .coleccion-pagina__banner-contenido {
     position: relative;
@@ -118,8 +110,6 @@
     line-height: 1.8;
 }
 
-/* enlace para descubrir */
-
 .coleccion-pagina__enlace {
     display: inline-block;
     margin-top: 12px;
@@ -137,8 +127,6 @@
     color: var(--color-dorado);
     border-color: var(--color-marfil);
 }
-
-/* productos de cada colección */
 
 .coleccion-pagina__productos {
     padding: 0 80px;
@@ -203,87 +191,6 @@
     font-weight: 600;
 }
 
-/* lista de favoritos */
-
-.favoritos__lista {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-    width: 100%;
-    max-width: 1000px;
-    margin: 35px;
-}
-
-.favoritos__producto {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    border: 1px solid var(--color-borde);
-    background-color: var(--color-marfil);
-}
-
-.favoritos__imagen {
-    display: block;
-    width: 100%;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-}
-
-/* información del producto */
-
-.favoritos__informacion {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 18px;
-}
-
-.favoritos__nombre {
-    color: var(--color-burdeos);
-    font-family: var(--font-logo);
-    font-size: 16px;
-    font-weight: 500;
-}
-
-.favoritos__material {
-    color: var(--color-texto);
-    font-size: 13px;
-}
-
-.favoritos__precio {
-    color: var(--color-burdeos);
-    font-size: 15px;
-    font-weight: 600;
-}
-
-/* botón para quitar favoritos */
-
-.favoritos__quitar {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 38px;
-    height: 38px;
-    border: none;
-    border-radius: 50%;
-    background-color: var(--color-marfil);
-    color: var(--color-vino);
-    font-size: 17px;
-    cursor: pointer;
-}
-
-/* ocultar elementos */
-
-.favoritos__vacio[hidden] {
-    display: none !important;
-}
-
-/* adaptación para tablet */
-
 @media (min-width: 601px) and (max-width: 1024px) {
 
     .coleccion-pagina__encabezado {
@@ -325,13 +232,7 @@
     .coleccion-pagina__productos .catalogo__imagen {
         height: 350px;
     }
-
-    .favoritos__lista {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 }
-
-/* adaptación para móvil */
 
 @media (max-width: 600px) {
 
@@ -428,189 +329,4 @@
     .coleccion-pagina__productos .catalogo__precio {
         font-size: 12px;
     }
-
-    .favoritos__lista {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-}
-
-/* lista de productos del carrito */
-
-.carrito__lista {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    width: 100%;
-}
-
-/* tarjeta del producto */
-
-.carrito__producto {
-    display: grid;
-    grid-template-columns: 150px 1fr auto;
-    align-items: center;
-    gap: 22px;
-    padding: 20px;
-    border: 1px solid var(--color-borde);
-    background-color: var(--color-marfil);
-}
-
-/* imagen del producto */
-
-.carrito__imagen {
-    display: block;
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    background-color: var(--color-fondo-productos);
-}
-
-/* información del producto */
-
-.carrito__informacion {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 9px;
-}
-
-.carrito__nombre {
-    margin: 0;
-    color: var(--color-burdeos);
-    font-family: var(--font-logo);
-    font-size: 25px;
-    font-weight: 500;
-}
-
-.carrito__material,
-.carrito__talla {
-    margin: 0;
-    color: var(--color-texto);
-    font-size: 13px;
-}
-
-.carrito__precio {
-    margin: 0;
-    color: var(--color-burdeos);
-    font-size: 15px;
-    font-weight: 600;
-}
-
-/* controles de cantidad */
-
-.carrito__controles {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-top: 5px;
-}
-
-.carrito__cantidad {
-    width: 30px;
-    height: 30px;
-    border: 1px solid var(--color-borde);
-    background-color: transparent;
-    color: var(--color-burdeos);
-    font-size: 18px;
-    cursor: pointer;
-}
-
-.carrito__numero {
-    min-width: 15px;
-    color: var(--color-texto);
-    font-size: 14px;
-    text-align: center;
-}
-
-/* botón para eliminar */
-
-.carrito__eliminar {
-    width: 38px;
-    height: 38px;
-    border: none;
-    background-color: transparent;
-    color: var(--color-vino);
-    font-size: 17px;
-    cursor: pointer;
-}
-
-/* efectos */
-
-.carrito__cantidad:hover,
-.carrito__eliminar:hover {
-    color: var(--color-dorado);
-}
-
-/* adaptación a tablet */
-
-@media (max-width: 800px) {
-
-    .carrito__producto {
-        grid-template-columns: 110px 1fr auto;
-        gap: 15px;
-        padding: 15px;
-    }
-
-    .carrito__imagen {
-        width: 110px;
-        height: 110px;
-    }
-
-    .carrito__nombre {
-        font-size: 21px;
-    }
-}
-
-/* adaptación a celular */
-
-@media (max-width: 500px) {
-
-    .carrito__producto {
-        grid-template-columns: 90px 1fr auto;
-        gap: 12px;
-        padding: 12px;
-    }
-
-    .carrito__imagen {
-        width: 90px;
-        height: 90px;
-    }
-
-    .carrito__nombre {
-        font-size: 18px;
-    }
-
-    .carrito__material,
-    .carrito__talla {
-        font-size: 12px;
-    }
-}
-
-/* botón agregar al carrito desde favoritos */
-
-.favoritos__agregar {
-    width: 100%;
-    min-height: 42px;
-    margin-top: 8px;
-    padding: 10px 12px;
-    border: 1px solid var(--color-vino);
-    background-color: var(--color-vino);
-    color: var(--color-marfil);
-    font-family: var(--font-principal);
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 1px;
-    cursor: pointer;
-    transition: background-color 0.3s, color 0.3s;
-}
-
-.favoritos__agregar:hover {
-    background-color: transparent;
-    color: var(--color-vino);
-}
-
-.favoritos__agregar:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
 }

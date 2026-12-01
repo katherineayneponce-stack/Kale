@@ -1,0 +1,112 @@
+
+.favoritos__lista {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 35px;
+}
+
+.favoritos__producto {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--color-borde);
+    background-color: var(--color-marfil);
+}
+
+.favoritos__imagen {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.favoritos__informacion {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 18px;
+}
+
+.favoritos__nombre {
+    color: var(--color-burdeos);
+    font-family: var(--font-logo);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.favoritos__material {
+    color: var(--color-texto);
+    font-size: 13px;
+}
+
+.favoritos__precio {
+    color: var(--color-burdeos);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.favoritos__quitar {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--color-marfil);
+    color: var(--color-vino);
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.favoritos__agregar {
+    width: 100%;
+    min-height: 42px;
+    margin-top: 8px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-vino);
+    background-color: var(--color-vino);
+    color: var(--color-marfil);
+    font-family: var(--font-principal);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.favoritos__agregar:hover {
+    background-color: transparent;
+    color: var(--color-vino);
+}
+
+.favoritos__agregar:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.favoritos__vacio[hidden] {
+    display: none !important;
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .favoritos__lista {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+
+    .favoritos__lista {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}

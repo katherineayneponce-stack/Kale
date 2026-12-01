@@ -1,0 +1,149 @@
+.carrito__lista {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+}
+
+/* tarjeta del producto */
+
+.carrito__producto {
+    display: grid;
+    grid-template-columns: 150px 1fr auto;
+    align-items: center;
+    gap: 22px;
+    padding: 20px;
+    border: 1px solid var(--color-borde);
+    background-color: var(--color-marfil);
+}
+
+/* imagen del producto */
+
+.carrito__imagen {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    background-color: var(--color-fondo-productos);
+}
+
+/* información del producto */
+
+.carrito__informacion {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.carrito__nombre {
+    margin: 0;
+    color: var(--color-burdeos);
+    font-family: var(--font-logo);
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.carrito__material,
+.carrito__talla {
+    margin: 0;
+    color: var(--color-texto);
+    font-size: 13px;
+}
+
+.carrito__precio {
+    margin: 0;
+    color: var(--color-burdeos);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+
+.carrito__controles {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.carrito__cantidad {
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--color-borde);
+    background-color: transparent;
+    color: var(--color-burdeos);
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.carrito__numero {
+    min-width: 15px;
+    color: var(--color-texto);
+    font-size: 14px;
+    text-align: center;
+}
+
+/* botón para eliminar */
+
+.carrito__eliminar {
+    width: 38px;
+    height: 38px;
+    border: none;
+    background-color: transparent;
+    color: var(--color-vino);
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* efectos de los botones */
+
+.carrito__cantidad:hover,
+.carrito__eliminar:hover {
+    color: var(--color-dorado);
+}
+
+
+
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    .carrito__producto {
+        grid-template-columns: 110px 1fr auto;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .carrito__imagen {
+        width: 110px;
+        height: 110px;
+    }
+
+    .carrito__nombre {
+        font-size: 21px;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+
+    .carrito__producto {
+        grid-template-columns: 90px 1fr auto;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .carrito__imagen {
+        width: 90px;
+        height: 90px;
+    }
+
+    .carrito__nombre {
+        font-size: 18px;
+    }
+
+    .carrito__material,
+    .carrito__talla {
+        font-size: 12px;
+    }
+}
