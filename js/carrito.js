@@ -254,7 +254,7 @@ document.addEventListener("DOMContentLoaded", () => {
         guardarCarrito();
         mostrarCarrito();
 
-        alert("Producto agregado al carrito.");
+       /*  alert("Producto agregado al carrito."); */
 
     };
 

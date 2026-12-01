@@ -194,9 +194,7 @@
     color: #a83232;
 }
 
-/* adaptacion a tablets */
-
-@media (max-width: 800px) {
+@media (min-width: 601px) and (max-width: 1024px) {
 
     .usuario {
         padding: 50px 5%;
@@ -221,9 +219,7 @@
 
 }
 
-/* adaptacion a celulares */
-
-@media (max-width: 500px) {
+@media (max-width: 600px) {
 
     .usuario {
         padding: 40px 5%;

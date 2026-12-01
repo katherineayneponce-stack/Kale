@@ -1,11 +1,39 @@
+.favoritos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 380px;
+    padding: 50px 24px;
+}
+
+.favoritos__vacio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.favoritos__vacio[hidden] {
+    display: none !important;
+}
 
 .favoritos__lista {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
     width: 100%;
     max-width: 1000px;
-    margin: 35px;
+    margin: 35px auto;
+}
+
+.favoritos__lista:empty {
+    display: none;
 }
 
 .favoritos__producto {
@@ -69,7 +97,7 @@
 .favoritos__agregar {
     width: 100%;
     min-height: 42px;
-    margin-top: 8px;
+    margin-top: auto;
     padding: 10px 12px;
     border: 1px solid var(--color-vino);
     background-color: var(--color-vino);
@@ -92,10 +120,6 @@
     cursor: not-allowed;
 }
 
-.favoritos__vacio[hidden] {
-    display: none !important;
-}
-
 @media (min-width: 601px) and (max-width: 1024px) {
 
     .favoritos__lista {
@@ -108,5 +132,6 @@
     .favoritos__lista {
         grid-template-columns: 1fr;
         gap: 18px;
+        margin: 24px auto;
     }
 }
